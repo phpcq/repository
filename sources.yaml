@@ -138,6 +138,130 @@ repositories:
           requirements:
             php:
               php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.17.0
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.17.1
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.17.2
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.17.2
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.18.0
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.18.1
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.19.0
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.19.1
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.19.2
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.20.0
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.20.1
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.20.2
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.20.3
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.20.4
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.20.5
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version:
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.20.6
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.20.7
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.20.8
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.20.9
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.20.10
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.20.11
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.20.12
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.20.13
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version:
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.21.0
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.21.1
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.21.2
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.21.3
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.21.4
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
+        - version: 6.21.5
+          requirements:
+            php:
+              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
       phpunit:
         - version: 9.5.15
           requirements:
