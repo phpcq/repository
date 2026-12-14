@@ -198,10 +198,6 @@ repositories:
           requirements:
             php:
               php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
-        - version:
-          requirements:
-            php:
-              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
         - version: 6.20.6
           requirements:
             php:
@@ -231,10 +227,6 @@ repositories:
             php:
               php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
         - version: 6.20.13
-          requirements:
-            php:
-              php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
-        - version:
           requirements:
             php:
               php: ~8.2.27 || ~8.3.16 || ~8.4.3 || ~8.5.0
